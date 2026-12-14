@@ -1,0 +1,3 @@
+Set Environment Variables:
+CATALINA_HOME =  D:\Tomcat\apache-tomcat-10.1.xx
+Path: ;%CATALINA_HOME%\bin

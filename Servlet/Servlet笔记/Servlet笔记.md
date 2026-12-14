@@ -14,7 +14,7 @@
 
 #### 2) Build a servlet with Maven in Idea
 
-**2.1 How to build a servlet wit Maven?**
+**2.1 How to build a servlet with Maven?**
 
 See the related note in Idea.
 

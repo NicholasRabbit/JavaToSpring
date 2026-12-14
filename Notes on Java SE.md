@@ -1,12 +1,14 @@
-### 1, Naming conventions
+### 1, General
 
-#### Naming a Package
+#### (1) Naming conventions
+
+##### Naming a Package
 
 With programmers worldwide writing classes and interfaces using the  Java programming language, it is likely that many programmers will use  the same name for different types. In fact, the previous example does  just that: It defines a `Rectangle` class when there is already a `Rectangle` class in the `java.awt` package. Still, the compiler allows both classes to have the same name  if they are in different packages. The fully qualified name of each `Rectangle` class includes the package name. That is, the fully qualified name of the `Rectangle` class in the `graphics` package is `graphics.Rectangle`, and the fully qualified name of the `Rectangle` class in the `java.awt` package is `java.awt.Rectangle`.
 
 This works well unless two independent programmers use the same name for their packages. What prevents this problem? Convention.
 
-#### Naming Conventions
+##### Naming Conventions
 
 Package names are written in all lower case to avoid conflict with the names of classes or interfaces.
 
@@ -25,6 +27,20 @@ In some cases, the internet domain name may not be a valid package  name. This c
 | `123name.example.com`         | `com.example._123name`        |
 
 [Naming Conventions](https://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html)
+
+#### (2) Terminology 
+
+##### field
+
+```java
+public class Test {
+    private int i; 	// instance field
+    private static String name; // static instance field
+    public static final double PI_ISH = 3.14;	// constant field
+}
+```
+
+
 
 ### 2, Anonymous Classes of Concrete Class
 

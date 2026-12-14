@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<libraryInfos>
+    <libraryInfo home="C:\Users\askni\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.2.v20260203-1141\jre" version="25.0.2"/>
+    <libraryInfo home="D:\Program Files\JDK-25.02-Zulu" version="25.0.2"/>
+    <libraryInfo home="D:\Program Files\JDK-17" version="17.0.8"/>
+    <libraryInfo home="C:\Users\askni\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.2.v20260203-1141" version="25.0.2">
+        <bootpath>
+            <entry path="null"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="null"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="null"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="D:\Program Files\JDK-8-101" version="1.8.0_101">
+        <bootpath>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\resources.jar"/>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\rt.jar"/>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\sunrsasign.jar"/>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\jsse.jar"/>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\jce.jar"/>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\charsets.jar"/>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\jfr.jar"/>
+            <entry path="D:\Program Files\JDK-8-101\jre\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\ext"/>
+            <entry path="C:\windows\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="D:\Program Files\JDK-8-101\jre\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+</libraryInfos>
